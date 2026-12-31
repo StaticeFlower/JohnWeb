@@ -1,26 +1,65 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --jh-canvas: #F8FAFC;
+  --jh-surface: #FFFFFF;
+  --jh-navy: #0F294A;
+  --jh-navy-hover: #163760;
+  --jh-primary: #1D4ED8;
+  --jh-primary-hover: #1E40AF;
+  --jh-primary-soft: #EFF6FF;
+  --jh-available: #059669;
+  --jh-available-bright: #10B981;
+  --jh-available-soft: #ECFDF5;
+  --jh-limited: #D97706;
+  --jh-limited-soft: #FFFBEB;
+  --jh-full: #DC2626;
+  --jh-full-soft: #FEF2F2;
+  --jh-border: #E2E8F0;
+  --jh-border-strong: #CBD5E1;
+  --jh-ink: #0F172A;
+  --jh-ink-muted: #475569;
+  --jh-ink-subtle: #64748B;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-canvas: var(--jh-canvas);
+  --color-surface: var(--jh-surface);
+  --color-navy: var(--jh-navy);
+  --color-navy-hover: var(--jh-navy-hover);
+  --color-primary: var(--jh-primary);
+  --color-primary-hover: var(--jh-primary-hover);
+  --color-primary-soft: var(--jh-primary-soft);
+  --color-available: var(--jh-available);
+  --color-available-bright: var(--jh-available-bright);
+  --color-available-soft: var(--jh-available-soft);
+  --color-limited: var(--jh-limited);
+  --color-limited-soft: var(--jh-limited-soft);
+  --color-full: var(--jh-full);
+  --color-full-soft: var(--jh-full-soft);
+  --color-border: var(--jh-border);
+  --color-border-strong: var(--jh-border-strong);
+  --color-ink: var(--jh-ink);
+  --color-ink-muted: var(--jh-ink-muted);
+  --color-ink-subtle: var(--jh-ink-subtle);
+  --font-sans: var(--font-ibm-plex-sans-thai), ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background-color: var(--jh-canvas);
+  color: var(--jh-ink);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--jh-canvas);
+  color: var(--jh-ink);
+  font-family: var(--font-ibm-plex-sans-thai), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+.jh-navy-grid-pattern {
+  background-image:
+    linear-gradient(to right, #ffffff 1px, transparent 1px),
+    linear-gradient(to bottom, #ffffff 1px, transparent 1px);
+  background-size: 40px 40px;
 }
